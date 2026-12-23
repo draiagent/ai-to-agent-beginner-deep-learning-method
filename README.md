@@ -28,13 +28,9 @@ Agent 一次問一題，等待作答，再提供回饋。沒有作答記為未�
 適合一般新手學習陌生主題與工作方法。不自動將一般摘要或翻譯任務變成完整教學；高風險決策仍須可靠來源及適當專業判斷。
 
 ## 四張圖卡
-![第 01 張](assets/cards/01.png)
+<p align="center"><img src="assets/cards/01.png" width="49%" alt="第 01 張"> <img src="assets/cards/02.png" width="49%" alt="第 02 張"></p>
 
-![第 02 張](assets/cards/02.png)
-
-![第 03 張](assets/cards/03.png)
-
-![第 04 張](assets/cards/04.png)
+<p align="center"><img src="assets/cards/03.png" width="49%" alt="第 03 張"> <img src="assets/cards/04.png" width="49%" alt="第 04 張"></p>
 
 ## 文件導覽
 - [方法與 VAD／VAC](docs/method.md)
